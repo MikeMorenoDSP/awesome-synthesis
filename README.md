@@ -36,6 +36,7 @@ A curated list of free and open source resources for learning synthesis.
 - [Google - AR Synth](https://artsandculture.google.com/story/7AUBadCIL5Tnow) - Augmented reality synth studio.
 - [Web Audio Modules](https://www.webaudiomodules.org/wamsynths/) - obxd, dexed, tal noisemaker, and many other synths as web browser instruments.
 - [Subtract One](https://subtract.one/) - three oscillator subtractive synth.
+- [NoriSynth](https://synth.noribench.com/) - browser music studio with synths, drum machines, sequencers and audio labs built on the Web Audio API.
 
 ## Tutorial Websites
 - [Ableton - Learning Synths](https://learningsynths.ableton.com/) - interactive tutorial for learning synthesis.
